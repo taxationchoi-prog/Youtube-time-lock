@@ -6,7 +6,7 @@ import java.time.LocalDate;
 
 /** 오늘 사용 시간 저장. 날짜가 바뀌면 0부터 다시 센다. */
 final class Usage {
-    static final long LIMIT_MS = 60 * 60 * 1000L;
+    static final long LIMIT_MS = 30 * 60 * 1000L;
 
     private static SharedPreferences prefs(Context c) {
         return c.getSharedPreferences("usage", Context.MODE_PRIVATE);

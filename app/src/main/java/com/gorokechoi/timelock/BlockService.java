@@ -50,7 +50,7 @@ public class BlockService extends AccessibilityService {
 
         if (fullWindow && Usage.today(this) >= Usage.LIMIT_MS) {
             performGlobalAction(GLOBAL_ACTION_HOME);
-            Toast.makeText(this, "오늘 유튜브 1시간을 다 썼어요", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "오늘 유튜브 30분을 다 썼어요", Toast.LENGTH_SHORT).show();
         }
     }
 

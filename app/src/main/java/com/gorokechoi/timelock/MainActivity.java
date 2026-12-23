@@ -41,7 +41,7 @@ public class MainActivity extends Activity {
         boolean enabled = on != null && on.contains(getPackageName() + "/");
         long min = Usage.today(this) / 60000;
         status.setText((enabled ? "차단 작동 중" : "아직 차단이 꺼져 있어요")
-                + "\n오늘 사용: " + min + "분 / 60분");
+                + "\n오늘 사용: " + min + "분 / 30분");
         enable.setVisibility(enabled ? View.GONE : View.VISIBLE);
     }
 }
